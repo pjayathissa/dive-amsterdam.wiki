@@ -1,0 +1,5 @@
+- create a domain
+- Go to repo settings, scroll down to custom domain and add `diveamsterdam.com` as a custom domain. This will create a `CNAME` file in the root `master` directory
+- add a CNAME reference with host at `www` and value to `pjayathissa.github.io.`
+- add 4 A Records based on this list with host at `@` https://help.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-a-records-with-your-dns-provider
+- wait 24 hours and then enforce https
